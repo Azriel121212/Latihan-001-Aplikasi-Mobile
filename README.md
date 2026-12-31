@@ -1,53 +1,36 @@
-```dart
-  void main() {
-  print("cihuy");
-  print("cihuy");
-  
-  String produk = "Mie jebew level 7";
-  int stok = 21;
-  int harga = 15000; 
-  double ratingmakanan = 4.9; 
-  double beratporsi = 0.3; 
-  bool tersedia = true;
-  
-  print(produk);
-  print(stok);
-  print(harga);
-  print(ratingmakanan);
-  print(beratporsi);
-  print(tersedia);
-  
-  String alamat = "kebon cau";
-  print(alamat);
-  
-  print('$produk sisa $stok porsi dikirim ke $alamat');
-  
-  final String kurir = 'Gofood';
-  const int ongkir = 10000;
-  print('dikirim pakai $kurir ongkir Rp$ongkir');
-  
-  String? topping = 'Topping Keju';
-  print(topping);
-  topping = null;
-  print(topping);
-  
-  String dailyinmylife = "Rafly & Cahyo";
-  print(dailyinmylife);
-  
-  List<String> menufavorit = [
-    'Mie jebew',
-    'Seblak tulang',
-    'Basreng guntur doa ibu',
-    'Es teh solo anget',
-    'Dimsum udang',
-  ];
-  print(menufavorit);
-  print(menufavorit[0]);
-  print(menufavorit[1]);
-  print(menufavorit[2]);
-  print(menufavorit[3]);
-  print(menufavorit[4]);
-  
-  print('Rafly & Cahyo doyan makan '+ menufavorit[2]);
-}
-````
+# Latihan 001 Aplikasi Mobile
+
+Latihan Dart dasar tentang variabel, tipe data, nilai null, dan list.
+
+## Cara menjalankan
+
+Perlu Dart SDK. Jalankan perintah ini dari folder repo:
+
+```bash
+dart run latihan1.dart
+```
+
+## Contoh output
+
+```text
+cihuy
+Produk: Mie jebew level 7
+Stok: 21
+Harga: Rp15.000
+Rating makanan: 4.9
+Berat porsi: 0.3
+Tersedia: Ya
+Alamat: kebon cau
+Mie jebew level 7 sisa 21 porsi dikirim ke kebon cau
+dikirim pakai Gofood ongkir Rp10.000
+Topping: Topping Keju
+Topping: null
+Teman makan: Rafly & Cahyo
+Menu favorit: [Mie jebew, Seblak tulang, Basreng guntur doa ibu, Es teh solo anget, Dimsum udang]
+Menu favorit 1: Mie jebew
+Menu favorit 2: Seblak tulang
+Menu favorit 3: Basreng guntur doa ibu
+Menu favorit 4: Es teh solo anget
+Menu favorit 5: Dimsum udang
+Rafly & Cahyo doyan makan Basreng guntur doa ibu
+```

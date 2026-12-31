@@ -1,51 +1,58 @@
 void main() {
   print("cihuy");
-  print("cihuy");
-  
+
   String produk = "Mie jebew level 7";
   int stok = 21;
-  int harga = 15000; 
-  double ratingmakanan = 4.9; 
-  double beratporsi = 0.3; 
+  int harga = 15000;
+  double ratingMakanan = 4.9;
+  double beratPorsi = 0.3;
   bool tersedia = true;
-  
-  print(produk);
-  print(stok);
-  print(harga);
-  print(ratingmakanan);
-  print(beratporsi);
-  print(tersedia);
-  
+
+  print('Produk: $produk');
+  print('Stok: $stok');
+  print('Harga: ${formatRupiah(harga)}');
+  print('Rating makanan: $ratingMakanan');
+  print('Berat porsi: $beratPorsi');
+  print("Tersedia: ${tersedia ? 'Ya' : 'Tidak'}");
+
   String alamat = "kebon cau";
-  print(alamat);
-  
+  print('Alamat: $alamat');
+
   print('$produk sisa $stok porsi dikirim ke $alamat');
-  
+
   final String kurir = 'Gofood';
   const int ongkir = 10000;
-  print('dikirim pakai $kurir ongkir Rp$ongkir');
-  
+  print('dikirim pakai $kurir ongkir ${formatRupiah(ongkir)}');
+
   String? topping = 'Topping Keju';
-  print(topping);
+  print('Topping: $topping');
   topping = null;
-  print(topping);
-  
-  String dailyinmylife = "Rafly & Cahyo";
-  print(dailyinmylife);
-  
-  List<String> menufavorit = [
+  print('Topping: $topping');
+
+  String temanMakan = "Rafly & Cahyo";
+  print('Teman makan: $temanMakan');
+
+  List<String> menuFavorit = [
     'Mie jebew',
     'Seblak tulang',
     'Basreng guntur doa ibu',
     'Es teh solo anget',
     'Dimsum udang',
   ];
-  print(menufavorit);
-  print(menufavorit[0]);
-  print(menufavorit[1]);
-  print(menufavorit[2]);
-  print(menufavorit[3]);
-  print(menufavorit[4]);
-  
-  print('Rafly & Cahyo doyan makan '+ menufavorit[2]);
+  print('Menu favorit: $menuFavorit');
+  for (int i = 0; i < menuFavorit.length; i++) {
+    print('Menu favorit ${i + 1}: ${menuFavorit[i]}');
+  }
+
+  print('$temanMakan doyan makan ${menuFavorit[2]}');
+}
+
+String formatRupiah(int nilai) {
+  String angka = nilai.toString();
+  String hasil = '';
+  while (angka.length > 3) {
+    hasil = '.${angka.substring(angka.length - 3)}$hasil';
+    angka = angka.substring(0, angka.length - 3);
+  }
+  return 'Rp$angka$hasil';
 }
